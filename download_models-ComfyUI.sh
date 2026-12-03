@@ -986,6 +986,7 @@ CUSTOM_NODES=(
 "https://github.com/nregret/Comfyui-Anima-Tools.git"
 "https://github.com/yushan777/ComfyUI-Y7Nodes.git"
 "https://github.com/pamparamm/ComfyUI-ppm.git"
+"https://github.com/ArcAnima/ComfyUI-Anima-Ref-Adapter.git"
 )
 for url in ${CUSTOM_NODES[@]+"${CUSTOM_NODES[@]}"}; do
   clone_extension "$url"
